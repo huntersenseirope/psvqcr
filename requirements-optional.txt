@@ -1,0 +1,17 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Optional: only needed if you choose the "pywhatkit" WhatsApp alert method
+# (Twilio, in requirements.txt, is the recommended/headless-friendly option).
+#
+# pywhatkit drives your own logged-in WhatsApp Web session via a real
+# browser, so it needs a desktop environment (not a headless server) and
+# pulls in extra GUI-automation dependencies (pyautogui etc).
+#
+# Install with:
+#   pip install -r requirements-optional.txt
+
+pywhatkit>=5.4
+
+# Only needed if you pick the "OpenAI" AI provider in G > AI Setup.
+# Gemini and Ollama (the two FREE options) only need `requests`, which is
+# already in requirements.txt - you do NOT need this package for those.
+openai>=1.30.0

@@ -1,0 +1,17 @@
+{
+  "whatsapp_enabled": true,
+  "whatsapp_method": "pywhatkit",
+  "twilio_account_sid": "",
+  "twilio_auth_token": "",
+  "twilio_whatsapp_from": "whatsapp:+14155238886",
+  "whatsapp_to": "whatsapp:+919982795020",
+  "pywhatkit_phone": "+919982795020",
+  "notify_interval_minutes": 15,
+  "ai_provider": "ollama",
+  "gemini_api_key": "",
+  "gemini_model": "gemini-2.0-flash",
+  "ollama_host": "http://localhost:11434",
+  "ollama_model": "llama3.2",
+  "openai_api_key": "",
+  "openai_model": "gpt-4o-mini"
+}

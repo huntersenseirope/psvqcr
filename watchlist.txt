@@ -1,0 +1,7 @@
+# Add your own NSE stock codes here, one per line (no .NS needed)
+# Lines starting with # are ignored.
+TCS
+INFY
+RELIANCE
+HDFCBANK
+TATAMOTORS
